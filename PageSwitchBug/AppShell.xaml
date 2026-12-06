@@ -3,7 +3,7 @@
        xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
        xmlns:local="clr-namespace:PageSwitchBug"
        x:Class="PageSwitchBug.AppShell"
-       Shell.FlyoutBehavior="Disabled">
+       FlyoutBehavior="Flyout">
     <ShellContent Title="Main"
                   ContentTemplate="{DataTemplate local:MainPage}"
                   Route="MainPage" />

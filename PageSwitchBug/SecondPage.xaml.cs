@@ -4,7 +4,7 @@ namespace PageSwitchBug;
 
 public class SecondPage : ContentPage
 {
-    private const int ItemCount = 300; // set to 0 to test a trivial page
+    private const int ItemCount = 300;
 
     public SecondPage()
     {
