@@ -6,12 +6,10 @@
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
         <UseMaui>true</UseMaui>
-        <UseMaterial3>true</UseMaterial3>
         <SingleProject>true</SingleProject>
         <ApplicationId>com.PageSwitchBug.test</ApplicationId>
         <ApplicationVersion>1</ApplicationVersion>
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
-        <TrimMode>full</TrimMode>
         <RuntimeIdentifiers>android-arm64</RuntimeIdentifiers>
     </PropertyGroup>
 

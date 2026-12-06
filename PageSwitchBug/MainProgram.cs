@@ -1,3 +1,5 @@
+using Microsoft.Maui.Controls.Handlers.Compatibility;
+
 namespace PageSwitchBug;
 
 public static class MauiProgram
@@ -11,7 +13,9 @@ public static class MauiProgram
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
-            });
+            })
+            .ConfigureMauiHandlers(handlers =>
+                handlers.AddHandler<AppShell, ShellRenderer>());
 
         return builder.Build();
     }
