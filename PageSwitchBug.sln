@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PageSwitchBug", "PageSwitchBug\PageSwitchBug.csproj", "{5DB2480B-3887-46A8-A16E-B7B7493EA911}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DB2480B-3887-46A8-A16E-B7B7493EA911}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB2480B-3887-46A8-A16E-B7B7493EA911}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DB2480B-3887-46A8-A16E-B7B7493EA911}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{5DB2480B-3887-46A8-A16E-B7B7493EA911}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DB2480B-3887-46A8-A16E-B7B7493EA911}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DB2480B-3887-46A8-A16E-B7B7493EA911}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

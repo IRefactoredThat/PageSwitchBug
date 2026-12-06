@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PageSwitchBug.MainPage"
+             Title="Main"
+             BackgroundColor="{AppThemeBinding Light=#FFB347, Dark=#7A3E00}">
+    <VerticalStackLayout Padding="24" Spacing="16" VerticalOptions="Center">
+        <Button Text="Push second page" Clicked="OnPushClicked" />
+        <Button Text="Toggle theme" Clicked="OnToggleThemeClicked" />
+    </VerticalStackLayout>
+</ContentPage>

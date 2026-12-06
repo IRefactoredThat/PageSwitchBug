@@ -1,0 +1,17 @@
+# Nix / direnv generated files
+.direnv/
+nix/*
+flake*
+.envrc
+result
+result-*
+
+# Local NuGet cache (NUGET_PACKAGES is set to .nuget/packages in the dev shell)
+.nuget/
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# IDE
+.idea/

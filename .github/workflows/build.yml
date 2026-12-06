@@ -1,0 +1,44 @@
+name: build
+
+on:
+  push:
+    branches:
+      - '**'
+    paths-ignore:
+      - '**/*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Install Android workload
+        run: dotnet workload install android
+
+      - name: Publish
+        run: |
+          dotnet publish PageSwitchBug/PageSwitchBug.csproj \
+            -c Release \
+            -p:ApplicationVersion="${{ github.run_number }}" \
+            -o "${{ runner.temp }}/out"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pageswitchbug-${{ github.run_number }}-apk
+          path: ${{ runner.temp }}/out/*.apk
+          if-no-files-found: error
